@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  --pastel-yellow: #fef9e6; 
+  --warm-white: #ffffff;
+  --text-dark: #5c4b3a; 
+  --accent-color: #fca311; 
+  --accent-hover: #e58e00;
+  --wa-color: #25D366;
+  --wa-hover: #1ebe57;
+  --shadow-sm: 0 4px 14px rgba(0,0,0,0.03);
+  --shadow-lg: 0 15px 35px rgba(252, 163, 17, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Nunito', sans-serif;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, .nav-brand {
+  font-family: 'Fredoka', sans-serif;
+}
+
+body {
+  background-color: var(--pastel-yellow);
+  color: var(--text-dark);
+}
+
+/* --- Navigasi --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.nav-links a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+  text-align: center;
+  padding: 6rem 5% 5rem;
+  background: radial-gradient(circle at top, var(--warm-white) 0%, var(--pastel-yellow) 100%);
+}
+
+.badge-po {
+  display: inline-block;
+  background-color: #fff3cd;
+  color: #d97706;
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-title-main {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  margin-bottom: 1.5rem; /* <-- Jaraknya dilebarin di sini */
+  text-shadow: 2px 2px 0px #fff;
+}
+
+.hero-subtitle {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #4a3827;
+  margin-bottom: 1.5rem;
+}
+
+.tagline-desc {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.6;
+  color: #6b5a49;
+}
+
+/* --- Tombol Umum --- */
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.1rem;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+}
+
+.cta-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4);
+}
+
+.wa-btn { background-color: var(--wa-color); color: #fff; }
+.wa-btn-small { background-color: var(--wa-color); color: #fff; padding: 0.8rem 1.8rem; font-size: 1rem; box-shadow: none;}
+.wa-btn-small:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3); }
+
+/* --- Menu Section --- */
+.menu-section {
+  padding: 4rem 5%;
+  background-color: var(--warm-white);
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  box-shadow: 0 -10px 30px rgba(0,0,0,0.02);
+}
+
+.section-title { text-align: center; margin-bottom: 2rem; }
+.section-title h2 { font-size: 2.5rem; color: #4a3827; }
+.title-underline { width: 80px; height: 6px; background-color: var(--accent-color); margin: 0.8rem auto 0; border-radius: 10px; }
+
+.category-header {
+  margin: 3.5rem 0 1.5rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 3px dashed #f1f1f1;
+}
+
+.category-header h3 { font-size: 1.6rem; color: #4a3827; }
+.category-note { font-size: 0.95rem; color: #d97706; margin-top: 0.5rem; font-weight: 600; }
+
+.menu-grid {
+  display: grid;
+  /* Grid ini yang bikin tampilan otomatis nyesuaiin HP atau Laptop */
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Menu Card --- */
+.menu-card {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+  border: 1px solid #f9f9f9;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--pastel-yellow);
+}
+
+.hampers-card {
+  background: linear-gradient(to bottom right, #fff, var(--pastel-yellow));
+  border: 1px solid #ffe082;
+}
+
+.card-content h3 { font-size: 1.25rem; margin-bottom: 0.5rem; color: #4a3827; }
+.detail { color: #8c7b6a; font-size: 0.9rem; line-height: 1.5; margin-bottom: 1rem; flex-grow: 1; }
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #f5f5f5;
+}
+
+.price { font-weight: 800; font-size: 1.15rem; color: var(--accent-color); }
+
+/* --- Footer --- */
+.contact-section {
+  background-color: #4a3827;
+  color: #fff;
+  padding: 4rem 5% 2rem;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+  gap: 2rem;
+}
+
+.footer-brand h3 { font-size: 2rem; color: var(--pastel-yellow); margin-bottom: 0.5rem; }
+.footer-brand p { color: #d1c4b7; font-size: 1rem; }
+.footer-info h4 { font-size: 1.2rem; margin-bottom: 1rem; color: var(--accent-color); }
+.footer-info p { margin-bottom: 0.5rem; font-size: 0.95rem; color: #e6ddd3; }
+.footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; font-size: 0.85rem; color: #a39587; }
+
+
+/* =======================================================
+   RESPONSIVE DESIGN (KHUSUS UNTUK HP DAN TABLET) 
+   ======================================================= */
+@media screen and (max-width: 768px) {
+  .hero-section {
+    padding: 4rem 5% 3rem;
+  }
+  
+  .hero-title-main {
+    font-size: 2.8rem; /* Ukuran diperkecil untuk HP */
+  }
+
+  .hero-subtitle {
+    font-size: 1.3rem; /* Ukuran diperkecil untuk HP */
+  }
+
+  .tagline-desc {
+    font-size: 1rem;
+  }
+
+  .section-title h2 {
+    font-size: 2rem;
+  }
+
+  .nav-links {
+    display: none; /* Menyembunyikan menu link di HP biar rapi */
+  }
+  
+  .menu-grid {
+    /* Menyesuaikan grid agar 1 kolom di layar yang sangat kecil */
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero-title-main {
+    font-size: 2.2rem; /* Makin kecil untuk HP layar sempit */
+  }
+  
+  .cta-button {
+    padding: 0.8rem 1.8rem;
+    font-size: 1rem;
+    width: 100%; /* Tombol jadi full width di HP */
+  }
+}
